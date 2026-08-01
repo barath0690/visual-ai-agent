@@ -1,0 +1,5 @@
+node_modules/
+.env
+server/data/raw_events.json
+server/data/activity_summaries.json
+.DS_Store
